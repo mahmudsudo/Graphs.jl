@@ -269,6 +269,7 @@ export
     # centrality
     betweenness_centrality,
     closeness_centrality,
+    harmonic_centrality,
     degree_centrality,
     indegree_centrality,
     outdegree_centrality,
@@ -546,6 +547,7 @@ include("persistence/common.jl")
 include("persistence/lg.jl")
 include("centrality/betweenness.jl")
 include("centrality/closeness.jl")
+include("centrality/harmonic.jl")
 include("centrality/stress.jl")
 include("centrality/degree.jl")
 include("centrality/katz.jl")
