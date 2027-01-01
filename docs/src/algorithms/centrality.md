@@ -15,6 +15,7 @@ Modules = [Graphs]
 Pages   = [
     "centrality/betweenness.jl",
     "centrality/closeness.jl",
+    "centrality/harmonic.jl",
     "centrality/degree.jl",
     "centrality/eigenvector.jl",
     "centrality/katz.jl",
