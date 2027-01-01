@@ -120,6 +120,7 @@ tests = [
     "community/rich_club",
     "centrality/betweenness",
     "centrality/closeness",
+    "centrality/harmonic",
     "centrality/degree",
     "centrality/katz",
     "centrality/pagerank",
